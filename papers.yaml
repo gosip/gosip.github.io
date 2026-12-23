@@ -1,0 +1,81 @@
+# Papers shown on papers.html. After editing, run: python3 build.py
+# Required: title, topic (csp, fpt or other), authors, link, date (first appeared). Optional: note, more (extra links).
+
+- title: "Kernelization lower bounds under NP ≠ coNP"
+  topic: fpt
+  authors: [Fedor V. Fomin, Petr A. Golovach]
+  link: https://arxiv.org/abs/2612.25558
+  date: 2026-12-15
+
+- title: "Polynomial-Size Multicut-Mimicking Networks and Polynomial Kernels for Edge Multiway Cut and Edge Multicut"
+  topic: fpt
+  authors: [Zimo Sheng, Mingyu Xiao]
+  link: https://arxiv.org/abs/2612.22821
+  date: 2026-12-14
+
+- title: "When Recursion is Better than Permutation: Breaking the Factorial Barrier for Directed Feedback Vertex Set"
+  topic: fpt
+  authors: [Daniel Lokshtanov, M. S. Ramanujan, Saket Saurabh]
+  link: https://arxiv.org/abs/2612.23251
+  date: 2026-12-14
+
+- title: "Directed Feedback Vertex Set has No Polynomial Kernel"
+  topic: fpt
+  authors: [Madhumita Kundu, Daniel Lokshtanov, Fahad Panolan, M. S. Ramanujan, Saket Saurabh, Meirav Zehavi]
+  link: https://arxiv.org/abs/2612.15451
+  date: 2026-12-09
+
+- title: "A Polynomial Compression Lower Bound for Directed Feedback Vertex Set"
+  topic: fpt
+  authors: [Tomohiro Koana, Soh Kumabe]
+  link: https://arxiv.org/abs/2612.13108
+  date: 2026-12-08
+
+- title: "On Problems Exactly as Hard as FPT = W[1]"
+  topic: fpt
+  authors: [Tomohiro Koana, Soh Kumabe]
+  link: https://arxiv.org/abs/2612.10657
+  date: 2026-12-07
+
+- title: "Odd Cycle Transversal in Subexponential Parameterized Time"
+  topic: fpt
+  authors: [SiliconRaven]
+  link: https://github.com/SiliconRaven/odd-cycle-transversal
+  date: 2026-12-06
+
+- title: "After ETH: Foundations of Subexponential Parameterized Algorithms"
+  topic: fpt
+  authors: [Madhumita Kundu, Fahad Panolan, Saket Saurabh, Jie Xue, Meirav Zehavi]
+  link: https://arxiv.org/abs/2612.03668
+  date: 2026-12-02
+
+- title: "A simple algorithm for all tractable finite-domain constraint satisfaction problems"
+  topic: csp
+  authors: [Claude]
+  link: https://github.com/anthropics/crypto-notes/tree/main/notes/000141-simple-tractable-csp-algorithm
+  date: 2026-12-22
+
+- title: "Finite-domain constraint satisfaction in linear Datalog"
+  topic: csp
+  authors: ["Florian Starke", "Manuel Bodirsky"]
+  link: https://arxiv.org/abs/2612.35452
+  date: 2026-12-21
+  more: ["https://github.com/FlorianStarke/Lean-Linear-Datalog"]
+
+- title: "After ETH: Subexponential Parameterized Algorithms for Undirected Paths and Cycles"
+  topic: fpt
+  authors: ["Ajaykrishnan E S", "Daniel Lokshtanov", "Saket Saurabh", "Jie Xue"]
+  link: https://arxiv.org/abs/2612.13406
+  date: 2026-12-08
+
+- title: "A single-exponential algorithm for Edge Multicut"
+  topic: fpt
+  authors: ["Tomohiro Koana", "Soh Kumabe"]
+  link: https://hexagonmath.org/2612.03338
+  date: 2026-12-17
+
+- title: "A Refutation of #ETH via Ring CSPs, and Its Algorithmic Consequences"
+  topic: other
+  authors: ["Serge Gaspers"]
+  link: https://arxiv.org/abs/2612.34699
+  date: 2026-12-21

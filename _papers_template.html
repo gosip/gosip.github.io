@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papers to read</title>
+<link rel="icon" href="images/abacus.ico">
+<script>MathJax = {tex: {inlineMath: [['$', '$']]}};</script>
+{{mathjax}}
+<style>
+@import url(https://fonts.googleapis.com/css?family=Open+Sans);
+
+a { color: green; text-decoration: none; }
+a:visited { color: darkgreen; }
+a:hover { text-decoration: underline; }
+body { background-color: #dddddd; font-family: 'Open Sans', sans-serif; margin: 0; }
+#frame { margin: 50px auto; border: 1px solid; background-color: #ffffff; max-width: 1250px; }
+#textbox { padding: 40px; }
+#columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+@media (max-width: 900px) { #columns { grid-template-columns: 1fr; } #frame { margin: 0; } }
+ul { list-style-type: none; padding: 0; }
+li { padding: 8px 0; }
+.info, .note { color: #666666; font-size: 85%; }
+</style>
+</head>
+<body>
+<div id="frame">
+<div id="textbox">
+<div id="columns">
+{{papers}}
+</div>
+
+</div>
+</div>
+</body>
+</html>
