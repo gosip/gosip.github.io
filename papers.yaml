@@ -121,3 +121,9 @@
   authors: ["Bundit Laekhanukit"]
   link: https://arxiv.org/abs/2612.26260
   date: 2026-12-16
+
+- title: "On the spectral refutation of the Exponential Time Hypothesis"
+  topic: csp
+  authors: ["Stuart Hadfield"]
+  link: https://hexagonmath.org/2612.06182
+  date: 2026-12-22
