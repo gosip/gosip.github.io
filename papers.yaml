@@ -79,3 +79,27 @@
   authors: ["Serge Gaspers"]
   link: https://arxiv.org/abs/2612.34699
   date: 2026-12-21
+
+- title: "Deterministic Polynomial Kernels for Subset Feedback Vertex Set and Vertex Multiway Cut with Deletable Terminal Vertices"
+  topic: fpt
+  authors: ["Tian Bai", "Mingyu Xiao"]
+  link: https://arxiv.org/abs/2612.36034
+  date: 2026-12-22
+
+- title: "After ETH: Canonical Sparsification for Set Packing and Covering"
+  topic: fpt
+  authors: ["Madhumita Kundu", "Fahad Panolan", "Saket Saurabh", "Meirav Zehavi"]
+  link: https://arxiv.org/abs/2612.10660
+  date: 2026-12-07
+
+- title: "A Nearly Single-Exponential Algorithm for Directed Feedback Vertex Set"
+  topic: fpt
+  authors: ["Jongseo Lee"]
+  link: https://hexagonmath.org/2612.01896
+  date: 2026-12-14
+
+- title: "Subspace Recovery and Polynomial Inapproximability of Parameterized k-Clique"
+  topic: fpt
+  authors: ["Yijia Chen", "Bundit Laekhanukit", "Yangluo Zheng"]
+  link: https://arxiv.org/abs/2612.22155
+  date: 2026-12-14
