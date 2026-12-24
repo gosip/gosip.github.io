@@ -103,3 +103,21 @@
   authors: ["Yijia Chen", "Bundit Laekhanukit", "Yangluo Zheng"]
   link: https://arxiv.org/abs/2612.22155
   date: 2026-12-14
+
+- title: "Universal algorithms for the Constraint Satisfaction Problem"
+  topic: csp
+  authors: ["Dmitriy Zhuk"]
+  link: https://arxiv.org/abs/2612.39321
+  date: 2026-12-23
+
+- title: "Sampling as a Reduction between Constraint Satisfaction Problems"
+  topic: csp
+  authors: ["Jakub Rydval", "Christoph Spiess"]
+  link: https://arxiv.org/abs/2612.39370
+  date: 2026-12-23
+
+- title: "A Note on Total FPT-Inapproximability of $k$-Clique from the $k$-Clique Hypothesis"
+  topic: fpt
+  authors: ["Bundit Laekhanukit"]
+  link: https://arxiv.org/abs/2612.26260
+  date: 2026-12-16
